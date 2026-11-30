@@ -8,7 +8,7 @@ The SSM Agent reaches the **public SSM endpoints through a NAT Gateway**, so thi
 
 ## Architecture
 
-🖼️ Full diagram: [architecture.excalidraw](./architecture.excalidraw) (open at https://excalidraw.com or with the VS Code Excalidraw extension)
+![Architecture](./architecture.png)
 
 ```
 EC2 (private subnet) ──▶ NAT Gateway ──▶ Internet Gateway ──▶ AWS SSM public endpoints ◀── Laptop (AWS CLI + Session Manager plugin)
