@@ -48,4 +48,4 @@ terraform destroy
 
 ## Lab notes
 
-📘 Full lab notes (deployed resources, Terraform outputs, session output and verification results): **[node.md](./node.md)**
+📘 Full lab notes (deployed resources, Terraform outputs, session output and verification results): **[note.md](./note.md)**
