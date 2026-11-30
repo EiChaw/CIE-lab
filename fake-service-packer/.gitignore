@@ -1,0 +1,13 @@
+# Packer build output (AMI IDs per build; regenerated on every packer build)
+manifest.json
+
+# Packer cache / crash logs
+packer_cache/
+crash.log
+
+# Local only, not part of this repo
+aws_linux_image.pkr.hcl
+screenshots/
+
+# macOS
+.DS_Store
