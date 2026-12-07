@@ -6,6 +6,8 @@ Step 1 of the hub/spoke series: everything is in **one region (Tokyo)**. The sta
 
 ## Architecture
 
+![Architecture](./architecture.png)
+
 ```
                  ┌──────────────────── hub-vpc 10.0.0.0/16 ────────────────────┐
                  │  Interface endpoints (private DNS OFF), 2 AZs:              │
